@@ -1,0 +1,6 @@
+{
+  "name": "SEBMON Cafe & Restaurant",
+  "description": "Saheed Nagar's finest cafe and restaurant offering artisanal coffees, gourmet food, live music, and cozy dining.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
